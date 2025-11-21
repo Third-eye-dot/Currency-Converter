@@ -91,3 +91,5 @@ Go to the Symptom Checker feature and input "headache, fever, fatigue." Verify t
 Navigate to the Calendar and successfully book a mock appointment, then check that it appears in your 'Upcoming Appointments' list.
 
 7. Screenshots (optional but recommended)
+   <img width="500" height="176" alt="image" src="https://github.com/user-attachments/assets/acc95d23-511c-4679-8968-15d37cdcdb7b" />
+
